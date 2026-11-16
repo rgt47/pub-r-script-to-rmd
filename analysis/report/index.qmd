@@ -19,6 +19,9 @@ cluster-order: 2
 into polished analytical
 reports](media/images/hero.png){.img-fluid width=80% fig-align="center"}
 
+*A working script is most of a report already; the remaining step
+should take minutes, not an afternoon.*
+
 # Introduction
 
 Converting a working R script into a presentable
@@ -509,7 +512,7 @@ packages need to be uninstalled; `knitr` and
 installation.
 
 ![Refining the workflow from draft to polished
-report](media/images/ambiance3.png){.img-fluid height=3.5in}
+report](media/images/ambiance3.jpg){.img-fluid height=3.5in}
 
 # What Did We Learn?
 
